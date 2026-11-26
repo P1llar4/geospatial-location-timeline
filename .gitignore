@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+*.xlsx
+*.json
+kadi_interactive_map.html
+private/
