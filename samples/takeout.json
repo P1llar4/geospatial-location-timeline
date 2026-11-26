@@ -1,0 +1,34 @@
+{
+  "locations": [
+    {
+      "latitudeE7": 488520000,
+      "longitudeE7": 23340000,
+      "timestamp": "2026-01-01T12:10:00Z",
+      "accuracy": 12
+    },
+    {
+      "latitudeE7": 488500000,
+      "longitudeE7": 23310000,
+      "timestampMs": "1767268800000",
+      "accuracy": 7
+    },
+    {
+      "latitudeE7": 488520000,
+      "longitudeE7": 23340000,
+      "timestamp": "2026-01-02T12:10:00Z",
+      "accuracy": 9
+    },
+    {
+      "latitudeE7": 488520000,
+      "longitudeE7": 23340000,
+      "timestamp": "2026-01-01T12:10:00Z",
+      "accuracy": 12
+    },
+    {
+      "latitudeE7": 488520000,
+      "longitudeE7": 23340000,
+      "timestamp": "2026-01-01T13:00:00Z",
+      "accuracy": 250
+    }
+  ]
+}
