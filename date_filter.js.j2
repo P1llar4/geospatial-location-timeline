@@ -1,0 +1,39 @@
+{% macro script(this, kwargs) %}
+(function () {
+    const map = {{ this._parent.get_name() }};
+    const cluster = {{ this.markers.get_name() }};
+    const route = {{ this.route.get_name() }};
+    const heat = {{ this.density.get_name() }};
+    const observations = {{ this.observations | tojson }};
+    const days = [...new Set(observations.map(([stamp]) => stamp.slice(0, 10)))];
+    const control = L.control({position: "topleft"});
+    control.onAdd = function () {
+        const panel = L.DomUtil.create("div", "leaflet-bar");
+        panel.style.cssText = "background:white;color:#222;padding:6px";
+        const label = document.createElement("label");
+        label.textContent = "Date (UTC) ";
+        const select = document.createElement("select");
+        select.add(new Option("All dates", ""));
+        for (const day of days) select.add(new Option(day, day));
+        label.appendChild(select);
+        panel.appendChild(label);
+        L.DomEvent.disableClickPropagation(panel);
+        L.DomEvent.disableScrollPropagation(panel);
+        function render() {
+            const rows = select.value
+                ? observations.filter(([stamp]) => stamp.startsWith(select.value))
+                : observations;
+            const coords = rows.map(([, lat, lon]) => [lat, lon]);
+            cluster.clearLayers();
+            cluster.addLayers(rows.map(([stamp, lat, lon]) =>
+                L.marker([lat, lon]).bindTooltip(stamp)));
+            route.setLatLngs(coords);
+            heat.setLatLngs(coords);
+        }
+        select.addEventListener("change", render);
+        render();
+        return panel;
+    };
+    control.addTo(map);
+})();
+{% endmacro %}

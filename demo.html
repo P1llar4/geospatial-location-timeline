@@ -16,7 +16,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_d67a3416ca3b25561096f590a631a548 {
+                #map_8384e1f32f429c0c21c4018c184dd88b {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -262,14 +262,14 @@
 <body>
     
     
-            <div class="folium-map" id="map_d67a3416ca3b25561096f590a631a548" ></div>
+            <div class="folium-map" id="map_8384e1f32f429c0c21c4018c184dd88b" ></div>
         
 </body>
 <script>
     
     
-            var map_d67a3416ca3b25561096f590a631a548 = L.map(
-                "map_d67a3416ca3b25561096f590a631a548",
+            var map_8384e1f32f429c0c21c4018c184dd88b = L.map(
+                "map_8384e1f32f429c0c21c4018c184dd88b",
                 {
                     center: [48.85249999999999, 2.3362499999999997],
                     crs: L.CRS.EPSG3857,
@@ -286,7 +286,7 @@
 
         
     
-            var tile_layer_45e6de6d8280948bee8d18436471854a = L.tileLayer(
+            var tile_layer_759b27b190abb5c2f6d165680643bd75 = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -303,10 +303,10 @@
             );
         
     
-            tile_layer_45e6de6d8280948bee8d18436471854a.addTo(map_d67a3416ca3b25561096f590a631a548);
+            tile_layer_759b27b190abb5c2f6d165680643bd75.addTo(map_8384e1f32f429c0c21c4018c184dd88b);
         
     
-            var heat_map_727329fb4f16381a9dd7088a3dbdc381 = L.heatLayer(
+            var heat_map_ef02dd74f87b10c5db184fb941e73e6e = L.heatLayer(
                 [[48.85, 2.331], [48.852, 2.334], [48.854, 2.34], [48.854, 2.34]],
                 {
   "minOpacity": 0.5,
@@ -317,117 +317,87 @@
             );
         
     
-            heat_map_727329fb4f16381a9dd7088a3dbdc381.addTo(map_d67a3416ca3b25561096f590a631a548);
+            heat_map_ef02dd74f87b10c5db184fb941e73e6e.addTo(map_8384e1f32f429c0c21c4018c184dd88b);
         
     
-            var marker_cluster_17f08705e088f5f078300a6c955ed015 = L.markerClusterGroup(
+            var marker_cluster_91839600d5237e9a8cb1bab0021bb120 = L.markerClusterGroup(
                 {
 }
             );
         
     
-            var marker_fe4edb3bc2a7f70d2089c86663909dbb = L.marker(
-                [48.85, 2.331],
-                {
-}
-            ).addTo(marker_cluster_17f08705e088f5f078300a6c955ed015);
+            marker_cluster_91839600d5237e9a8cb1bab0021bb120.addTo(map_8384e1f32f429c0c21c4018c184dd88b);
         
     
-            marker_fe4edb3bc2a7f70d2089c86663909dbb.bindTooltip(
-                `<div>
-                     2026-01-01T12:00:00+00:00
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var marker_18d4ee6858fc0b2f3557a5f1f9345e0b = L.marker(
-                [48.852, 2.334],
-                {
-}
-            ).addTo(marker_cluster_17f08705e088f5f078300a6c955ed015);
-        
-    
-            marker_18d4ee6858fc0b2f3557a5f1f9345e0b.bindTooltip(
-                `<div>
-                     2026-01-01T12:10:00+00:00
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var marker_aeb65925200cc35903f7dbaa6b9d179b = L.marker(
-                [48.854, 2.34],
-                {
-}
-            ).addTo(marker_cluster_17f08705e088f5f078300a6c955ed015);
-        
-    
-            marker_aeb65925200cc35903f7dbaa6b9d179b.bindTooltip(
-                `<div>
-                     2026-01-01T12:20:00+00:00
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var marker_4badc694c52b47b683d2f6c66cbd5f23 = L.marker(
-                [48.854, 2.34],
-                {
-}
-            ).addTo(marker_cluster_17f08705e088f5f078300a6c955ed015);
-        
-    
-            marker_4badc694c52b47b683d2f6c66cbd5f23.bindTooltip(
-                `<div>
-                     2026-01-01T12:30:00+00:00
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            marker_cluster_17f08705e088f5f078300a6c955ed015.addTo(map_d67a3416ca3b25561096f590a631a548);
-        
-    
-            var poly_line_bfaa370fe2da513c2589b97714617a16 = L.polyline(
+            var poly_line_34cdea964f2a629e2c2a3dbc16b280a2 = L.polyline(
                 [[48.85, 2.331], [48.852, 2.334], [48.854, 2.34], [48.854, 2.34]],
                 {"bubblingMouseEvents": true, "color": "#264d89", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#264d89", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "name": "Chronological route", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
-            ).addTo(map_d67a3416ca3b25561096f590a631a548);
+            ).addTo(map_8384e1f32f429c0c21c4018c184dd88b);
         
     
-            map_d67a3416ca3b25561096f590a631a548.fitBounds(
+            map_8384e1f32f429c0c21c4018c184dd88b.fitBounds(
                 [[48.85, 2.331], [48.854, 2.34]],
                 {"maxZoom": 15}
             );
         
     
-            var layer_control_ea47ea5ce115b8798a71a816c3a916d2_layers = {
+            var layer_control_4cc991f27056ddf0b78b7744fa45fdb0_layers = {
                 base_layers : {
-                    "openstreetmap" : tile_layer_45e6de6d8280948bee8d18436471854a,
+                    "openstreetmap" : tile_layer_759b27b190abb5c2f6d165680643bd75,
                 },
                 overlays :  {
-                    "Point density" : heat_map_727329fb4f16381a9dd7088a3dbdc381,
-                    "Timestamped observations" : marker_cluster_17f08705e088f5f078300a6c955ed015,
+                    "Point density" : heat_map_ef02dd74f87b10c5db184fb941e73e6e,
+                    "Timestamped observations" : marker_cluster_91839600d5237e9a8cb1bab0021bb120,
                 },
             };
-            let layer_control_ea47ea5ce115b8798a71a816c3a916d2 = L.control.layers(
-                layer_control_ea47ea5ce115b8798a71a816c3a916d2_layers.base_layers,
-                layer_control_ea47ea5ce115b8798a71a816c3a916d2_layers.overlays,
+            let layer_control_4cc991f27056ddf0b78b7744fa45fdb0 = L.control.layers(
+                layer_control_4cc991f27056ddf0b78b7744fa45fdb0_layers.base_layers,
+                layer_control_4cc991f27056ddf0b78b7744fa45fdb0_layers.overlays,
                 {
   "position": "topright",
   "collapsed": false,
   "autoZIndex": true,
 }
-            ).addTo(map_d67a3416ca3b25561096f590a631a548);
+            ).addTo(map_8384e1f32f429c0c21c4018c184dd88b);
 
         
+    
+(function () {
+    const map = map_8384e1f32f429c0c21c4018c184dd88b;
+    const cluster = marker_cluster_91839600d5237e9a8cb1bab0021bb120;
+    const route = poly_line_34cdea964f2a629e2c2a3dbc16b280a2;
+    const heat = heat_map_ef02dd74f87b10c5db184fb941e73e6e;
+    const observations = [["2026-01-01T12:00:00+00:00", 48.85, 2.331], ["2026-01-01T12:10:00+00:00", 48.852, 2.334], ["2026-01-02T12:20:00+00:00", 48.854, 2.34], ["2026-01-02T12:30:00+00:00", 48.854, 2.34]];
+    const days = [...new Set(observations.map(([stamp]) => stamp.slice(0, 10)))];
+    const control = L.control({position: "topleft"});
+    control.onAdd = function () {
+        const panel = L.DomUtil.create("div", "leaflet-bar");
+        panel.style.cssText = "background:white;color:#222;padding:6px";
+        const label = document.createElement("label");
+        label.textContent = "Date (UTC) ";
+        const select = document.createElement("select");
+        select.add(new Option("All dates", ""));
+        for (const day of days) select.add(new Option(day, day));
+        label.appendChild(select);
+        panel.appendChild(label);
+        L.DomEvent.disableClickPropagation(panel);
+        L.DomEvent.disableScrollPropagation(panel);
+        function render() {
+            const rows = select.value
+                ? observations.filter(([stamp]) => stamp.startsWith(select.value))
+                : observations;
+            const coords = rows.map(([, lat, lon]) => [lat, lon]);
+            cluster.clearLayers();
+            cluster.addLayers(rows.map(([stamp, lat, lon]) =>
+                L.marker([lat, lon]).bindTooltip(stamp)));
+            route.setLatLngs(coords);
+            heat.setLatLngs(coords);
+        }
+        select.addEventListener("change", render);
+        render();
+        return panel;
+    };
+    control.addTo(map);
+})();
 </script>
 </html>

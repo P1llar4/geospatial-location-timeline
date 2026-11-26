@@ -4,7 +4,7 @@ A Python and Folium portfolio project for exploring timestamped observations on 
 
 ## View the example
 
-Download [the example map](demo.html) using GitHub's **Download raw file** button and open it in a browser. It includes four fictional observations near Paris. The route connects observations in time order; it does not reconstruct streets traveled. The heatmap shows observation density, not time spent at a location. The HTML loads map tiles and JavaScript from the internet.
+Download [the example map](demo.html) using GitHub's **Download raw file** button and open it in a browser. It includes four fictional observations near Paris across two UTC dates. Use the date selector to show all observations or a single day. The markers, route, and heatmap update together. The route connects observations in time order; it does not reconstruct streets traveled. The heatmap shows observation density, not time spent at a location. The HTML loads map tiles and JavaScript from the internet.
 
 ## Run locally
 

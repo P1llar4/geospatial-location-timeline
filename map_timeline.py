@@ -4,6 +4,7 @@ from pathlib import Path
 
 import folium
 import pandas as pd
+from branca.element import MacroElement, Template
 from folium.plugins import HeatMap, MarkerCluster
 
 
@@ -29,14 +30,22 @@ def build_map(df):
     # Adapted from the archived Excel/Folium project.
     m = folium.Map(location=[df["Latitude"].mean(), df["Longitude"].mean()], zoom_start=11)
     coordinates = df[["Latitude", "Longitude"]].values.tolist()
-    HeatMap(coordinates, radius=15, name="Point density").add_to(m)
+    density = HeatMap(coordinates, radius=15, name="Point density").add_to(m)
     markers = MarkerCluster(name="Timestamped observations").add_to(m)
-    for row in df.itertuples(index=False):
-        folium.Marker([row.Latitude, row.Longitude], tooltip=row.Timestamp.isoformat()).add_to(markers)
-    if len(coordinates) > 1:
-        folium.PolyLine(coordinates, color="#264d89", name="Chronological route").add_to(m)
+    route = folium.PolyLine(coordinates, color="#264d89", name="Chronological route").add_to(m)
+    observations = [
+        [row.Timestamp.isoformat(), row.Latitude, row.Longitude]
+        for row in df.itertuples(index=False)
+    ]
+    date_filter = MacroElement()
+    date_filter._template = Template(Path(__file__).with_name("date_filter.js.j2").read_text())
+    date_filter.observations = observations
+    date_filter.markers = markers
+    date_filter.route = route
+    date_filter.density = density
     m.fit_bounds(m.get_bounds(), max_zoom=15)
     folium.LayerControl(collapsed=False).add_to(m)
+    date_filter.add_to(m)
     return m
 
 
